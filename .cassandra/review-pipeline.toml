@@ -1,0 +1,29 @@
+# Pre-review subagent pipeline for menny.github.io.
+max_concurrency = 2
+
+[[subagents]]
+title = "PR summary"
+description = "Summarize the pull request changes"
+prompt_file = "pre-review-summary.md"
+required = false
+user_visible = true
+reviewer_input = true
+
+[subagents.llm]
+model = "gemini-4-helium"
+provider_options = { "thinking-level" = "LOW" }
+
+[[subagents]]
+title = "Blog post pre-mortem"
+description = "Run an adversarial pre-mortem review on changed blog posts"
+prompt_file = "pre-mortem-subagent.md"
+required = false
+user_visible = true
+reviewer_input = true
+allow_mcps = true
+globs = ["_posts/**"]
+scoped_diff = true
+
+[subagents.llm]
+model = "gemini-4-neon"
+provider_options = { "thinking-level" = "HIGH" }
