@@ -2,7 +2,7 @@
 	<div class="page-header raised post-hero">
 	  <div class="post-meta">
 		<span class="post-date" itemprop="datePublished">{{ page.date | date_to_long_string }}</span>
-		<span class="post-read-time">{{ content | number_of_words | divided_by: 180 | plus: 1 }} min read</span>
+		{% include reading_time.html content=content %}
 		<span class="post-author" itemprop="author" itemscope itemtype="http://schema.org/Person">By <span itemprop="name">{{site.author.name}}</span></span>
 	  </div>
 	  <h1 itemprop="headline">{{ page.title }} {% if page.tagline %}<small>{{page.tagline}}</small>{% endif %}</h1>
@@ -122,6 +122,7 @@
         </div>
 	
 		<footer class="post-footer">
+		  <p>Opinions are my own and occasionally tested in production.</p>
 		  <p>&copy; <span itemprop="copyrightYear">{{ site.time | date: '%Y' }}</span> <span itemprop="copyrightHolder">{{ site.author.name }}</span>
 			  with help from <a href="http://jekyllbootstrap.com" target="_blank" title="The Definitive Jekyll Blogging Framework">Jekyll Bootstrap</a>
 			  and <a href="http://twitter.github.com/bootstrap/" target="_blank">Twitter Bootstrap</a>

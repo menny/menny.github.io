@@ -2,8 +2,9 @@
 layout: post
 title: Maven and Support Library Artifacts in Buck a.k.a. Wait, It Doesn't Have Full Dependency Resolution Support!?
 date:   2015-11-06 11:32:00
-categories: [android, buck, gradle, maven]
-tags: [android]
+permalink: /android/buck/gradle/maven/2015/11/06/buck-maven-and-support
+categories: [android, build-systems]
+tags: [gradle]
 updates: []
 ---
 [Buck](https://buckbuild.com/) is _Facebook_'s super fast build system. How fast? Up to [7.5 times](https://buckbuild.com/article/exopackage.html). That was intriging enough to get me to try it out, and immediately realizing that the platform is not complete..

@@ -2,8 +2,9 @@
 layout: post
 title: "LLM Evaluations a.k.a. How We Avoid Wat-Did-You-Say Moments"
 date:   2025-08-29 12:00:00
-categories: [ai, llm, asana]
-tags: [evaluations, testing, quality, aicamp]
+permalink: /ai/llm/asana/2025/08/29/llm-evaluations-at-asana
+categories: [ai]
+tags: [llm, testing]
 updates: []
 ---
 

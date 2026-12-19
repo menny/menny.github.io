@@ -2,8 +2,9 @@
 layout: post
 title: "Faster Builds Without Owning Code a.k.a. I Don't Know Rust, But AI Does"
 date: 2026-01-18 12:00:00
-categories: [ai, build-system, rust]
-tags: [bazel, ai-agent, developer-experience, performance]
+permalink: /ai/build-system/rust/2026/01/18/i-dont-know-rust-but-ai-does
+categories: [ai, build-systems]
+tags: [agents, bazel, developer-experience, performance]
 first_letter_image: "assets/first-letter/2026-01-18-i-dont-know-rust-but-ai-does-2"
 updates:
   - date: 2026-01-19 12:00:00

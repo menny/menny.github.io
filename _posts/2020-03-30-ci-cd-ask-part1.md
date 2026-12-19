@@ -2,8 +2,9 @@
 layout: post
 title: CI/CD at AnySoftKeyboard Part 1 aka Is it ready to ship?
 date:   2020-03-30 20:03:30
-categories: [anysoftkeyboard, ci]
-tags: [android, ci, static-analysis, tests, github]
+permalink: /anysoftkeyboard/ci/2020/03/30/ci-cd-ask-part1
+categories: [android, ci-cd]
+tags: [anysoftkeyboard, github, release-engineering, testing]
 updates: []
 ---
 

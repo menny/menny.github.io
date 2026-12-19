@@ -2,8 +2,9 @@
 layout: post
 title: "No! We don't use that here! a.k.a. Making AI Coding NP-Complete"
 date: 2026-01-31 12:00:00
-categories: [ai, llm, software-engineering]
-tags: [agents, fine-tuning, developer-experience]
+permalink: /ai/llm/software-engineering/2026/01/31/no-we-dont-use-that-here
+categories: [ai, software-engineering]
+tags: [agents, developer-experience, llm]
 first_letter_image: "assets/first-letter/2026-01-31-no-we-dont-use-that-here"
 updates:
   - date: 2026-02-05 10:00:00

@@ -2,8 +2,9 @@
 layout: post
 title: Auto-Generate Version Name a.k.a. It Is So Boring Incrementing Build, Let Git Do It
 date:   2015-04-13 20:52:00
-categories: [android, git, gradle]
-tags: [android]
+permalink: /android/git/gradle/2015/04/13/auto-generate-version-name
+categories: [android, build-systems]
+tags: [developer-experience, git, gradle]
 updates: []
 ---
 _0.0.1_, _0.0.2_, _0.1.0_, _0.1.1_, _0.1.3_,.... I'm super lazy, and I get bored really quickly with repeating tasks. So, whenever

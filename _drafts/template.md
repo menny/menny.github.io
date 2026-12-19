@@ -2,8 +2,8 @@
 layout: post
 title: Title Here
 date:   2013-12-09 13:07:00
-categories: [android, branding]
-tags: [tips, hacx]
+categories: [android]
+tags: [tips, ui]
 ---
 _Italic_
 **Bold**

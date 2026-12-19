@@ -2,8 +2,9 @@
 layout: post
 title: "CI/CD at AnySoftKeyboard Part 2 aka Ship It!"
 date:   2025-11-09 12:00:00
-categories: [anysoftkeyboard, cd]
-tags: [android, cd, deployment, github, play-store, alpha, beta, stable]
+permalink: /anysoftkeyboard/cd/2025/11/09/ci-cd-ask-part2
+categories: [android, ci-cd]
+tags: [anysoftkeyboard, github, release-engineering]
 updates: []
 ---
 

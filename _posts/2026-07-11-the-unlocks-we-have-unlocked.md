@@ -3,8 +3,9 @@ layout: post
 title: "Like this. No, Wait... Maybe Like That? a.k.a. The Domain Translation Unlock"
 date: 2026-07-11 12:00:00
 first_letter_image: "assets/first-letter/2026-08-04-unlocks"
-categories: [ai, art]
-tags: [tattoo, productivity]
+permalink: /ai/art/2026/07/11/the-unlocks-we-have-unlocked
+categories: [ai, field-notes]
+tags: [llm, productivity]
 updates:
   - date: 2026-08-04 10:00:00
     reason: "Initial AI-assisted technical research paragraph"

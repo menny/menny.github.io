@@ -1,0 +1,13 @@
+{%- assign read_words = include.content | number_of_words -%}
+{%- assign read_minutes = read_words | divided_by: 180 | plus: 1 -%}
+{%- if read_minutes < 1 -%}{%- assign read_minutes = 1 -%}{%- endif -%}
+{%- if read_minutes <= 4 -%}
+  {%- assign read_risk = "low" -%}
+{%- elsif read_minutes <= 8 -%}
+  {%- assign read_risk = "medium" -%}
+{%- elsif read_minutes <= 14 -%}
+  {%- assign read_risk = "hard" -%}
+{%- else -%}
+  {%- assign read_risk = "hard — but why??" -%}
+{%- endif -%}
+<span class="post-read-time">{{ read_minutes }} min read · physical risk: {{ read_risk }}</span>

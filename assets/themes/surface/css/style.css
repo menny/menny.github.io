@@ -98,6 +98,19 @@ h1,
   margin-top: var(--space-2);
 }
 
+/* Temporary transition note: safe to remove */
+.rename-note {
+  text-align: center;
+  color: var(--color-muted);
+  font-size: 0.92em;
+  margin: 0 auto var(--space-3);
+  padding: var(--space-1) var(--space-2);
+  max-width: 640px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--card-radius);
+  background: var(--color-surface-muted);
+}
+
 .post-properties li {
   margin-left: 0em;
   padding-left: 0em;

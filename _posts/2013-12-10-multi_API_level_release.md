@@ -2,8 +2,9 @@
 layout: post
 title: Multiple API Level APK Release a.k.a I'm Done With Legacy
 date:   2013-12-10 10:29:00
+permalink: /android/2013/12/10/multi_API_level_release
 categories: [android]
-tags: [tips, anysoftkeyboard]
+tags: [anysoftkeyboard, release-engineering, tips]
 updates: []
 ---
 Up until recently, [AnySoftKeyboard](http://anysoftkeyboard.github.io) was supporting Android devices all the way back to 1.5 in a single APK.
