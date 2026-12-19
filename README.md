@@ -2,7 +2,7 @@
 
 This repository includes my web-pages.
 
-Visit http://menny.github.io to enjoy it.
+Visit https://menny.github.io to enjoy it.
 
 ### Running locally
 
