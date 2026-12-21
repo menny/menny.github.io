@@ -12,8 +12,8 @@ Recently, I've [merged](https://github.com/AnySoftKeyboard/AnySoftKeyboard/pull/
 
 This is the first of three parts:
 
-1. [Continuous Integration](/2020/03/30/ci-cd-ask-part1.html), aka _CI_.
-1. [Continuous Deployment](/2025/11/09/ci-cd-ask-part2.html), aka _CD_.
+1. [Continuous Integration](/anysoftkeyboard/ci/2020/03/30/ci-cd-ask-part1), aka _CI_.
+1. [Continuous Deployment](/anysoftkeyboard/cd/2025/11/09/ci-cd-ask-part2), aka _CD_.
 1. Complimenting workflows.
 
 # Process
