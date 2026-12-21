@@ -2,8 +2,9 @@
 layout: post
 title: Branding the EdgeEffect aka Hit the Wall with Your Own Color
 date:   2013-12-09 13:07:00
-categories: [android, branding]
-tags: [tips, hacx]
+permalink: /android/branding/2013/12/09/branding-edge-effect
+categories: [android]
+tags: [tips, ui]
 updates: []
 ---
 Lately, I've become sort of branding obsessed; colors, font sizes and types, UI language, they all seem _so_ important to me, 

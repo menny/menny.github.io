@@ -2,15 +2,16 @@
 # For more see: http://jekyllrb.com/docs/permalinks/
 permalink: /:categories/:year/:month/:day/:title
 
-exclude: [".rvmrc", ".rbenv-version", "README.md", "Rakefile", "changelog.md"]
+exclude: [".rvmrc", ".rbenv-version", "README.md", "AGENTS.md", "Rakefile", "changelog.md"]
 
 # Themes are encouraged to use these universal variables
 # so be sure to set them if your theme uses them.
 #
-name: Let Me Explain Myself&hellip;
-title : Let Me Explain Myself&hellip;
+name: Thinking Is a Dangerous Pastime.
+title: Thinking Is a Dangerous Pastime.
 highlighter: rouge
-tagline: Programming tricks, software design, and system architecture blog
+tagline: Thoughts on software engineering, developer experience, build systems, and AI tooling—lessons learned the hard way.
+description: Thoughts on software engineering, developer experience, build systems, and AI tooling—lessons learned the hard way.
 author:
   name: Menny Even Danan
   github: menny

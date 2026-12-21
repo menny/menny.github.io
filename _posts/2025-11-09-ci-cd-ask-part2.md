@@ -2,12 +2,13 @@
 layout: post
 title: "CI/CD at AnySoftKeyboard Part 2 aka Ship It!"
 date:   2025-11-09 12:00:00
-categories: [anysoftkeyboard, cd]
-tags: [android, cd, deployment, github, play-store, alpha, beta, stable]
+permalink: /anysoftkeyboard/cd/2025/11/09/ci-cd-ask-part2
+categories: [android, ci-cd]
+tags: [anysoftkeyboard, github, release-engineering]
 updates: []
 ---
 
-In [Part 1 of this series](/2020/03/30/ci-cd-ask-part1.html), we discussed how Continuous Integration (CI) at AnySoftKeyboard ensures that our `main` branch is always in a healthy, shippable state. Through rigorous testing, static analysis, and code style checks, we gain the confidence that our code is robust and ready for prime time.
+In [Part 1 of this series]({% post_url 2020-03-30-ci-cd-ask-part1 %}), we discussed how Continuous Integration (CI) at AnySoftKeyboard ensures that our `main` branch is always in a healthy, shippable state. Through rigorous testing, static analysis, and code style checks, we gain the confidence that our code is robust and ready for prime time.
 
 But what good is a perfectly integrated codebase if it never reaches our users? This is where [Continuous Deployment](https://en.wikipedia.org/wiki/Continuous_deployment) (CD) comes into play. In this second part, we'll dive into how AnySoftKeyboard automates the process of getting our application from our `main` and release branches directly into the hands of our users.
 

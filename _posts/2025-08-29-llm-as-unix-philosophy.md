@@ -2,8 +2,9 @@
 layout: post
 title: "My LLM Tooling Doctrine: The Unix Philosophy for Local AI"
 date:   2025-11-08 12:00:00
-categories: [ai, llm]
-tags: [ai, developer-experience]
+permalink: /ai/llm/2025/11/08/llm-as-unix-philosophy
+categories: [ai]
+tags: [developer-experience, llm]
 updates:
   - date: 2025-11-08 18:00:00
     reason: "Grammar and style fixes, updated tool names"

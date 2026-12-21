@@ -1,13 +1,16 @@
 ---
 layout: default
-title: Let Me Explain Myself&hellip;
+title: Thinking Is a Dangerous Pastime.
+description: Thoughts on software engineering, developer experience, build systems, and AI tooling—lessons learned the hard way.
 ---
 
 {% include JB/setup %}
 
 <div id="home">
   <section itemscope itemtype="http://schema.org/Blog">
-  <h1><span itemprop="name">{{ site.title }}</span><small> - <span itemprop="description">{{site.tagline}}</span></small></h1>
+  <h1 title="I know"><span itemprop="name">{{ site.title }}</span><small> - <span itemprop="description">{{site.tagline}}</span></small></h1>
+  <!-- Temporary transition note: safe to remove -->
+  <p class="rename-note">Renamed from "Let Me Explain Myself" to "Thinking Is a Dangerous Pastime." Same author, same habits, slightly more honest warning label.</p>
   <ul class="posts" itemprop="blogPosts">
     {% for post in site.posts %}
       <li class="raised post-card">
@@ -16,7 +19,7 @@ title: Let Me Explain Myself&hellip;
             <meta itemprop="url" content="{{ post.url }}">
             <div class="post-card-meta">
               <span class="post-date" itemprop="datePublished">{{ post.date | date_to_string }}</span>
-              <span class="post-read-time">{{ post.content | number_of_words | divided_by: 180 | plus: 1 }} min read</span>
+              {% include reading_time.html content=post.content %}
             </div>
             <h2 class="post-card-title" itemprop="headline">{{ post.title }}</h2>
             <p class="post-card-excerpt">
@@ -52,6 +55,7 @@ title: Let Me Explain Myself&hellip;
        
   <hr>
   <footer>
+    <p>Opinions are my own and occasionally tested in production.</p>
     <p>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}
       with help from <a href="http://jekyllbootstrap.com" target="_blank" title="The Definitive Jekyll Blogging Framework">Jekyll Bootstrap</a>
       and <a href="http://twitter.github.com/bootstrap/" target="_blank">Twitter Bootstrap</a>

@@ -5,7 +5,7 @@ date:   2013-02-10 12:00:00
 permalink: /2013/02/Android-Memory-Leaks-OR-Different-Ways-to-Leak
 disqus_url: http://evendanan.net/2013/02/Android-Memory-Leaks-OR-Different-Ways-to-Leak
 categories: [android]
-tags: [tips, video, AnySoftKeyboard, memory leaks]
+tags: [anysoftkeyboard, performance, tips, video]
 ---
 <p>A few weeks ago I released <a href="https://plus.google.com/b/112371284450211079595/112371284450211079595/posts/MXGFUrZK7kV">version 85</a> of AnySoftKeyboard and soon after, crash reports started to hit my email box. It usually happens - mostly because I forget to test a feature, or just because the specific device decided it is time to crash (<a href="http://stackoverflow.com/questions/12732929/android-app-crashes-on-some-random-devices-targetinvocationexception" target="_blank">it happens</a>, really! The floor is crooked). But this time, all the crashes were of the same nature, and were many, about 5-10 a day.</br>
 The crashes were due to <a href="http://developer.android.com/reference/java/lang/OutOfMemoryError.html" target="_blank">OutOfMemoryError</a> (a.k.a, OOM), which usually means a memory leak in Android (<i>why?</i> Unlike a desktop, an Android device has very little heap to play with and leaking will fill that little space quickly), I started to look for them.</p>

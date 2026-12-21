@@ -2,9 +2,10 @@
 layout: post
 title: "Gemini, you're wrong a.k.a. Using the right tool"
 date: 2026-09-12 12:00:00
-categories: [ai]
+permalink: /ai/2026/09/12/netta-vs-cnn
+categories: [ai, field-notes]
 first_letter_image: "assets/first-letter/2026-09-12-netta-vs-cnn"
-tags: [productivity, design, system, funny]
+tags: [anti-patterns, llm, productivity]
 updates:
   - date: 2026-09-12 15:00:00
     reason: "Initial version"
