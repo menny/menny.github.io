@@ -46,7 +46,7 @@ Use lowercase kebab-case. Assign only categories from this list (do not duplicat
 
 All tags must use lowercase kebab-case (no spaces, no uppercase letters). Reuse an existing canonical tag before introducing a new one, and avoid one-off or mood-only tags.
 
-Canonical tags: `agents`, `anysoftkeyboard`, `bazel`, `developer-experience`, `git`, `github`, `gradle`, `java`, `llm`, `open-source`, `performance`, `php`, `productivity`, `release-engineering`, `testing`, `tips`, `ui`, `video`.
+Canonical tags: `agents`, `anti-patterns`, `anysoftkeyboard`, `bazel`, `developer-experience`, `git`, `github`, `gradle`, `java`, `llm`, `open-source`, `performance`, `php`, `productivity`, `release-engineering`, `testing`, `tips`, `tradeoffs`, `ui`, `video`.
 
 ### Permalink Preservation Rule
 

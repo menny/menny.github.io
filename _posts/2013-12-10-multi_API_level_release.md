@@ -8,7 +8,7 @@ tags: [anysoftkeyboard, release-engineering, tips]
 updates: []
 ---
 Up until recently, [AnySoftKeyboard](http://anysoftkeyboard.github.io) was supporting Android devices all the way back to 1.5 in a single APK.
-Mostly, it worked fine, and I was able to use [FrankenRobot](http://evendanan.net/2011/04/Backward-compatibility-in-Android-OR-How-I-made-a-2-2-Android-APK-run-under-1-5/)
+Mostly, it worked fine, and I was able to use [FrankenRobot](/2011/04/Backward-compatibility-in-Android-OR-How-I-made-a-2-2-Android-APK-run-under-1-5)
 to utilize higher API levels features successfully. But there was a cost.
 
 **TL; DR;**, you can check out [this screen-shot](https://lh6.googleusercontent.com/--sfgL7VjzbE/Uqc_eTbtugI/AAAAAAABVlg/VlDicW7uERY/s1800/multiple_API_versions_releasing.png), which explains a lot.
