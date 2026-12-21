@@ -1,4 +1,4 @@
-{%- assign read_words = include.content | number_of_words -%}
+{%- assign read_words = include.content | strip_html | number_of_words -%}
 {%- assign read_minutes = read_words | divided_by: 180 | plus: 1 -%}
 {%- if read_minutes < 1 -%}{%- assign read_minutes = 1 -%}{%- endif -%}
 {%- if read_minutes <= 4 -%}

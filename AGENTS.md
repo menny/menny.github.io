@@ -20,7 +20,7 @@ This repository hosts a Jekyll static site (`https://evendanan.net`) using the `
 
 ### Reading-Time Risk Tiers
 
-Reading time is rendered through `_includes/reading_time.html` using `number_of_words | divided_by: 180 | plus: 1` (minimum `1`). Derive the risk suffix from the displayed integer minute count:
+Reading time is rendered through `_includes/reading_time.html` using `strip_html | number_of_words | divided_by: 180 | plus: 1` (minimum `1`). Derive the risk suffix from the displayed integer minute count:
 
 - `1–4` min: `low`
 - `5–8` min: `medium`
