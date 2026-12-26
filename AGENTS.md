@@ -8,14 +8,14 @@ This repository hosts a Jekyll static site (`https://evendanan.net`) using the `
 
 ### Canonical Brand Copy
 
-- **Blog title:** `Thinking Is a Dangerous Pastime.` (include the trailing period).
+- **Blog title:** `Thinking Is a Dangerous Pastime` (no trailing period).
 - **Title tooltip:** `title="I know"` on the blog title masthead link (`_includes/themes/surface/default.html`) and index heading (`blog.html`).
 - **Description / subtitle:** `Thoughts on software engineering, developer experience, build systems, and AI tooling—lessons learned the hard way.`
 - **Footer line:** `Opinions are my own and occasionally tested in production.` (keep existing copyright and attribution links).
 - **404 message:** `404 — This page worked on my machine. Try the [archive](/blog.html) instead.` (keep existing layout and navigation chrome).
 - **Browser `<title>` format:**
-  - Blog index (`/blog.html`): `Thinking Is a Dangerous Pastime.`
-  - Individual posts: `<post title> — Thinking Is a Dangerous Pastime.`
+  - Blog index (`/blog.html`): `Thinking Is a Dangerous Pastime`
+  - Individual posts: `<post title> — Thinking Is a Dangerous Pastime`
 - **Feeds and metadata:** Keep `og:site_name`, `og:description`, `rss.xml` (`<title>` and `<description>`), and `atom.xml` (`<title>` and `<subtitle>`) synchronized with `_config.yml`. Preserve `/blog.html`, `/rss.xml`, and `/atom.xml`.
 
 ### Reading-Time Risk Tiers
